@@ -1,3 +1,4 @@
+<img width="815" height="701" alt="esquema_ecommerce" src="https://github.com/user-attachments/assets/2e9dfbbf-fa72-42f7-9a78-4bcfedeab495" />
 # Modelagem de Banco de Dados - E-commerce (Desafio DIO)
 
 Este repositório contém o esquema conceitual de banco de dados para um cenário de E-commerce, desenvolvido como parte de um desafio de projeto da [Digital Innovation One (DIO)].
